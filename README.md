@@ -125,6 +125,5 @@ This solution helps reduce service downtime by automatically detecting failures 
 
 **Ganesh Karthikeyan**
 
-DevOps / Platform Support Engineer
+DevOps & Platform Support Engineer with experience in GitLab Administration, Azure, Artifactory, Black Duck, Linux, and DevOps Automation.
 
-GitHub: https://github.com/ganeshK29
